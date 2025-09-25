@@ -77,8 +77,9 @@ Although the purpose of Git and GitHub is to collaborate in software development
 
 - Git is completely open-source. GitHub, on the other hand, is a profit-for-service business; although some of its functionalities are free, it is still a paid service.
 
+### Difference between Git and GitHub
 
-| s/no | Git | GitHub |
+| Category | Git | GitHub |
 | -----| ----| -------|
 | Definition | Git is a distributed version control system used to track changes in source code during development. It runs locally on your computer without requiring an internet connection.| GitHub is a cloud-based hosting platform that manages Git repositories. It allows developers to collaborate, share, and review code online. |
 | Function  | Git handles version control, enabling you to create branches, merge code, and manage history. It focuses on source code tracking and local project management.     | GitHub provides collaboration tools like pull requests, issues, and code reviews. It builds on Git by adding project management and social coding features.   |
@@ -87,9 +88,11 @@ Although the purpose of Git and GitHub is to collaborate in software development
 
 ## Setting up Git on your Windows
 
-**Download Git**: The first step is to download git on your system. Visit this site to [download the latest git version for your PC](https://git-scm.com/downloads)
+### Connecting Git to Windows
 
-**Use the command prompt to access Git**: Once you have installed Git, you can check what version is installed.
+- _**Download Git**_: The first step is to download git on your system. Visit this site to [download the latest git version for your PC](https://git-scm.com/downloads)
+
+- **Use the command prompt to access Git**: Once you have installed Git, you can check what version is installed.
 
 Go to the command line on your PC and type in the command below:
 
@@ -99,7 +102,7 @@ You will get a display like this:
 
 
 
-**Setup user details**: Now it is time to set up your details for your GIT such as username and email.
+- _**Setup user details**_: Now it is time to set up your details for your GIT such as username and email.
 
 Using the command line, you can set a user name using the following code:
 
@@ -118,7 +121,8 @@ You can set up a user email by typing the following into the command line:
 
 This will set my global user email as martinscharles561@gmail.com.
 
-**Create a directory and initialize it**: Now let us create a directory from the command line, initialize the directory, and commit changes to it.
+
+- _**Create a directory and initialize it**_: Now let us create a directory from the command line, initialize the directory, and commit changes to it.
 
 First, you create a directory using the command mkdir. Let’s name this directory BashExercises
 
@@ -134,7 +138,7 @@ While inside the directory, we initialize it using:
 Initializing a directory turns it into a git repository. If you have done this successfully, you should see the folder BashExercises on your laptop.
 
 
-**Add files to Git repository**: Now this is a git repository that you can work on, whether it is a adding a new file or updating the contents of the repository.
+- _**Add files to Git repository**_: Now this is a git repository that you can work on, whether it is a adding a new file or updating the contents of the repository.
 
 For instance, let’s add a text file called demo-test.
 
@@ -148,7 +152,7 @@ Once you have created this document, it is important for you to append the text 
 This will make sure the file is tracked. To make sure that all your files in your directory are tracked, you check the status of your Git using git status
 
 
-**Check Git status**: Your Git status should indicate that you are successfully tracking changes. Next, you can commit the file. A commit is a record of all the changes that you have made. After you have used git add to add all the files you wish to commit, you can then tell git to package them into a commit using the code:
+- _**Check Git status**_: Your Git status should indicate that you are successfully tracking changes. Next, you can commit the file. A commit is a record of all the changes that you have made. After you have used git add to add all the files you wish to commit, you can then tell git to package them into a commit using the code:
 
 The message in quotes is important because it helps other programmers who may use your code understand why you have made that commit and what the commit does.
 
@@ -156,7 +160,7 @@ The message in quotes is important because it helps other programmers who may us
 
 As I stated earlier, the best thing about git is the ability to branch and merge. So let’s branch and merge.
 
-**Creating a new branch**: If you wish to make a new feature and develop it without affecting the main code, that is where a branch comes in.
+- _**Creating a new branch**_: If you wish to make a new feature and develop it without affecting the main code, that is where a branch comes in.
 
 
 The code above creates a new branch called new-world and then moves to that branch. Now whatever changes you make will be made on that branch.
@@ -178,11 +182,11 @@ If you want to keep track of your files locally, then Git helps you do that, but
 
 ## Setting up GitHub on Windows
 
-Sign up: Go to the [GitHub website](https://github.com/). Click on [sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F) and follow the prompt.
+- _**Sign up**_: Go to the [GitHub website](https://github.com/). Click on [sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F) and follow the prompt.
 
 Once you have signed up you can[ sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsignup%3Fref_cta%3DSign%2Bup%26ref_loc%3Dheader%2Blogged%2Bout%26ref_page%3D%252F%26source%3Dheader-home) to your account and get started.
 
-Create a new repository: As I mentioned, GitHub is very much like Git, we can also create a repository on our GitHub. The difference is you are interacting with a user interface to achieve this.
+- _**Create a new repository**_: As I mentioned, GitHub is very much like Git, we can also create a repository on our GitHub. The difference is you are interacting with a user interface to achieve this.
 
 ### Creating a repository 
 
