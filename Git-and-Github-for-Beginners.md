@@ -5,231 +5,287 @@ by [Charles Martins](https://www.linkedin.com/in/charles-o-martins/)
 
 ## Introduction
 
-Software development is not an easy task. Often, more than one software engineer is needed to develop software. Collaboration is key in such instances. Think of Git and GitHub as tools that facilitate this collaboration. 
+Software development is rarely a solo effort. Projects can be complex, requiring multiple engineers to work together. Git and GitHub are the tools which facilitate this collaboration. 
 
-We have established [what dotnet core is](https://medium.com/@martinscharles561/getting-started-with-dotnet-core-fundamentals-and-setup-a5ba7676b16), [written our first Hello World code in C#](https://medium.com/@martinscharles561/fundamentals-of-c-programming-part-one-the-concepts-that-make-your-hello-world-a-reality-8838903ce0b1), and [understood key concepts in C#](https://medium.com/@martinscharles561/fundamentals-of-c-programming-part-two-digging-deeper-with-statements-and-arrays-317a33aa5949). Now, let's learn how to work with other software developers using Git and GitHub. 
+So far, we have explored [what dotnet core is](https://medium.com/@martinscharles561/getting-started-with-dotnet-core-fundamentals-and-setup-a5ba7676b16), [written our first *Hello World* code in C#](https://medium.com/@martinscharles561/fundamentals-of-c-programming-part-one-the-concepts-that-make-your-hello-world-a-reality-8838903ce0b1), and [reviewed key concepts in C#](https://medium.com/@martinscharles561/fundamentals-of-c-programming-part-two-digging-deeper-with-statements-and-arrays-317a33aa5949). Now, it's time to learn about collaborating with other developers using Git and GitHub. 
 
-When working with other software developers, you're either contributing to already written code or pushing new features of your own. By the end of this article, you would have learnt the following:    
+Working as part of a team of developers means either contributing to existing codebases or building new software.
 
+By the end of this article, you would have learnt the following: 
 
 > [Git and GitHub](#Git-and-GitHub)
 >
 > [Difference between Git and GitHub](#Git-vs-GitHub)
 >
-> [How to set up Git](#Setting-up-Git)
+> [How to set up Git](#Setting-up-Git-on-your-Windows)
 >
-> [How to set up GitHub](#Setting-up-GitHub)
+> [How to set up GitHub](#Setting-up-GitHub-on-Windows)
 >
 > [Branching and Merging in Git](#Branch-and-Merge-with-Git)
 > 
-> [Create a repository on GitHub](#Creating-a-repository)
+> [Create a repository on GitHub](#Creating-a-GitHub-account)
 
 ## Git and GitHub
 
 ### What is Git?
 
-Git is a distributed version control system, developed by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) in 2005. 
+Git is a distributed version control system developed in 2005 by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds). 
 
-A distributed version control system is a type of software that allows software developers to run their own copy of the source code. It's like distributing different copies of the same software on different computers.
+A distributed version control system (DVCS) allows developers to have their own complete copy of a project's source code, along with its entire revision history. In simpler terms, it's like providing identical copies of a codebase to different computers. 
 
-This is important because Software developers often work independently, even when collaborating. We do not want changes made on one engineer's computer to affect the work done on another's computer. This way, they can make changes to the source code, review the code or even update it without affecting the work of other engineers. 
+Why this matters
 
-Git allows you access to the entire codebase and its history (revisions) on your local machine. The beauty of Git is its ability to branch and merge. This means you can create changes without messing up the main code base, and when you are done with those changes, you can merge them into the main branch.
+- Developers often work independently on different parts of the project.
+- Changes stay in sync without breaking the codebase.
+- Work can continue offline without a central server.
 
-Git is just one of the distributed source code management systems; there are others like *Mercurial* and *Bazaar*.
+With Git, you can: 
 
-Git, as a distributed version control system, helps software development teams achieve the following:
+- Access the main codebase and its full revision history on your personal computer.
+- Create branches to test features, make changes, or fix bugs without disrupting the main project.
+- Revert to earlier versions using Git’s detailed revision history.
+
+Although Git is the most widely used DVCS, other systems like *Mercurial* and *Bazaar* also exist.
+
+### What Teams Can Do with Git. 
+
+Git ensures effective collaboration by allowing developers to:
 
 - **Clone repositories and create backup files.**
 
-A repository contains all your project files and their revision history. Using Git, every member of the team can have their own copy of the codebase to work with. You can also clone the files and put them on a hard drive as a backup in the event that a catastrophe happens.
+A repository stores project files along with their history. It can exist:
+- Locally (on your computer, using Git).
+- Remotely (on cloud platforms like GitHub or GitLab). 
 
-- **Faster builds with flexible branching and fast merging.**
+When engineers clone a repository, Git saves a full copy of the project on their local machine or hard drive. This copy works as a backup if the main server fails. 
 
-You can accelerate the delivery of projects with branching and merging. It is a distributed workflow where members of the team can work on different parts of the project and merge them without having to interrupt the workflow of others.
+- **Build Faster with Branching and Merging.**
 
-- **Code review and swift feedback.**
+Branches create separate workspaces so developers can: 
 
-Code can be reviewed and changes can be made quickly with a distributed version control system. Since developers can get a local copy, they can make changes, track changes, revert to previous changes, and debug easily.
+- Experiment with new features. 
+- Fix bugs. 
+- Work on different tasks simultaneously. 
+
+After changes are made on branches, developers merge them back into the main project. Git tracks the changes made and ensures a smooth merging. Branches are lightweight, making software development faster. 
+
+- **Review Code and Provide Swift Feedback.**
+
+Since Git distributes full copies of the project, developers can: 
+
+- Review code offline on their personal computer. 
+- Edit and debug code faster. 
+- Revert to earlier versions when needed. 
+
 
 ### What is GitHub?
 
-GitHub is a platform where developers who use Git can collaborate on open-source projects. GitHub allows members to share files, host their projects, and work on projects together. It uses Git under the hood, but has all these other features that provide benefits to its users.
+GitHub is a cloud-based platform that builds on Git. GitHub allows developers to: 
 
-While Git simply helps you track changes, GitHub provides you with many features, such as:
+- Share files. 
+- Host and manage projects. 
+- Team up to work on open-source and private codebases. 
 
-1. [Project management](https://www.jobsity.com/blog/a-quick-guide-to-using-github-for-project-management): GitHub has added features that can help project managers supervise software development on the platform. With [GitHub Issues](https://github.com/features/issues), project managers can create tasks (issues), assign tasks, track progress and relationships, leave notes, and make reports promptly.
+While Git helps you track changes locally, GitHub provides you with extra features. Such features include: 
 
-2. Safely handling packages: You can safely publish and consume software packages (e.g., APIs), which may be private or unique to your team or open-source to everyone, using [GitHub Packages](https://github.com/features/packages).
+1.**Project management**:
 
-3. Code safety and improved code writing: GitHub has tools to identify and analyse vulnerabilities in your code that you may have missed. Then you can review the code and make appropriate changes easily.
+Use tools like [GitHub Issues](https://github.com/features/issues) to create and assign tasks, track progress, give feedback and generate reports.  
 
-4. Code hosting: GitHub serves as a platform where millions of repositories are stored to be retrieved at a later time.
+
+2. **Package handling**: 
+
+Developers can publish software packages using [GitHub Packages](https://github.com/features/packages), whether the package is open-source or unique to the team. Anything from APIs to libraries can be shared both privately and publicly. 
+
+3. **Code security and quality**: 
+
+Identify and analyse vulnerabilities in the codebase by using GitHub's built-in tools. It's easier to review the code and make appropriate changes.
+
+4. **Code hosting**: 
+
+GitHub acts as a central hub for millions of repositories. Developers can store, retrieve, and collaborate on code from anywhere in the world.
 
 
 ## Git vs GitHub
 
-Although the purpose of Git and GitHub is to collaborate in software development, here are the key differences you have to note between the two:
+Git and GitHub both support collaboration in software development. However, they serve different purposes:  
 
-- Git is a version control system that is installed and maintained on your local computer, while GitHub is a Git repository hosting service that is exclusively cloud-based.
-
-- Git is designed to work well with text files, while GitHub expands on Git’s functionality and provides a graphical user interface.
-
-- Git is completely open-source. GitHub, on the other hand, is a profit-for-service business; although some of its functionalities are free, it is still a paid service.
+- **Git** is a version control system installed and maintained on your local computer, while **GitHub** is a cloud-based platform that hosts Git repositories.
+- **Git** works primarily with text files to manage version control, while **GitHub** expands this by adding a graphical interface and collaboration tools.
+- **Git** is fully open-source, whereas **GitHub** is a paid service (with some free features) operated as a business.
 
 ### Difference between Git and GitHub
 
 | Category | Git | GitHub |
 | -----| ----| -------|
-| Definition | Git is a distributed version control system used to track changes in source code during development. It runs locally on your computer without requiring an internet connection.| GitHub is a cloud-based hosting platform that manages Git repositories. It allows developers to collaborate, share, and review code online. |
-| Function  | Git handles version control, enabling you to create branches, merge code, and manage history. It focuses on source code tracking and local project management.     | GitHub provides collaboration tools like pull requests, issues, and code reviews. It builds on Git by adding project management and social coding features.   |
-| Usage   | Git is used locally on a developer’s machine for code management. It can also be used with any remote server without GitHub.      | GitHub is specifically an online platform that hosts Git repositories in the cloud. It enables teamwork across different locations via internet access.  |
-| Hosting | Git itself does not provide hosting services. You need a server or service provider to host Git repositories. | GitHub is a hosting service that stores repositories online. It ensures availability, backup, and version history in the cloud. |
+| Definition | A distributed version control system that tracks changes in source code. Runs locally without needing an internet connection.| A cloud-based platform that hosts Git repositories and supports collaboration, sharing, and reviews.|
+| Function  | Manages version control: creates branches, merges code, and tracks history. Focuses on local project management. | Adds collaboration tools like pull requests, issues, and code reviews. Extends Git with project management and social coding features.|
+| Usage   | Used locally on a developer’s machine. Can also connect to any remote server, not limited to GitHub. | Provides online hosting for Git repositories. Enables distributed teamwork over the internet. |
+| Hosting | Provides online hosting for Git repositories. Enables distributed teamwork over the internet. | Provides repository hosting in the cloud with backup, availability, and version history.|
 
 ## Setting up Git on your Windows
 
 ### Connecting Git to Windows
 
-- _**Download Git**_: The first step is to download git on your system. Visit this site to [download the latest git version for your PC](https://git-scm.com/downloads)
+#### **Download Git**: 
 
-- **Use the command prompt to access Git**: Once you have installed Git, you can check what version is installed.
+Go to the [official Git site](https://git-scm.com/downloads) and download the latest versinon for Windows. 
 
-Go to the command line on your PC and type in the command below:
+#### **Verify installation**: 
 
-The command line will display what version of git is installed. There are other git commands that you can use to see them type this into the command line:
+Open Command Prompt and run: 
+
+
+The command line will display what version of git is installed.
+
+
+#### **Look up other available Git commands**: 
+
+To see all available Git commands, run: 
+ 
+
 
 You will get a display like this:
 
 
 
-- _**Setup user details**_: Now it is time to set up your details for your GIT such as username and email.
+#### **Setup user details**: 
 
-Using the command line, you can set a user name using the following code:
+Configure your Git Username and email. These details will appear in your commits. 
 
-
-
-This will set the global username as charlemartins so that when you track changes and update code using git, you will be seen as charlesmartins
-
-You can set up a user email by typing the following into the command line:
+1. **Set a global username**
 
 
+This command sets your username globally so your commits show as **charlesmartins**
 
-This will set my global user email as martinscharles561@gmail.com.
-
-You can set up a user email by typing the following into the command line:
-
-
-This will set my global user email as martinscharles561@gmail.com.
+2. **Set a global email**
 
 
-- _**Create a directory and initialize it**_: Now let us create a directory from the command line, initialize the directory, and commit changes to it.
+This command sets your email globally so it appears in all commits as martinscharles561@gmail.com.
 
-First, you create a directory using the command mkdir. Let’s name this directory BashExercises
 
-So we enter the following into the command line:
+#### **Create a directory and initialize it**: 
 
-You enter this directory using the command cd.
+1. **Create a directory** 
 
 
 
-While inside the directory, we initialize it using:
+This command creates a folder called BashExercises and navigates into it. Note that the _mkdr_ command creates the directory and the _cd_ command enters it. 
+
+2. **Initialize the directory as a Git repository** 
 
 
-Initializing a directory turns it into a git repository. If you have done this successfully, you should see the folder BashExercises on your laptop.
+
+This turns the folder into a Git repository. 
 
 
-- _**Add files to Git repository**_: Now this is a git repository that you can work on, whether it is a adding a new file or updating the contents of the repository.
+#### **Add files to Git repository**: 
 
-For instance, let’s add a text file called demo-test.
-
-Create a text file called demo-test within the Git repo: BashExercises. like this:
+1. **Create a file** 
 
 
-The text document should contain some text like, “Hello world”.
+This creates a text file called demo-test.txt with the content Hello world.
 
-Once you have created this document, it is important for you to append the text file to the directory; otherwise, Git will be unable to track the file. You can do this using the command git add. This is called adding a file to the staging environment.
-
-This will make sure the file is tracked. To make sure that all your files in your directory are tracked, you check the status of your Git using git status
+2. **Stage the file** 
 
 
-- _**Check Git status**_: Your Git status should indicate that you are successfully tracking changes. Next, you can commit the file. A commit is a record of all the changes that you have made. After you have used git add to add all the files you wish to commit, you can then tell git to package them into a commit using the code:
+This adds the file to the staging area so Git can track it. 
 
-The message in quotes is important because it helps other programmers who may use your code understand why you have made that commit and what the commit does.
+
+3. **Check repository status**
+
+This shows which files are staged and ready to commit. 
+
+4. **Commit the file** 
+
+
+A commit records changes and includes a message explaining why you made them. 
+
 
 ### Branch and Merge with Git
 
 As I stated earlier, the best thing about git is the ability to branch and merge. So let’s branch and merge.
 
-- _**Creating a new branch**_: If you wish to make a new feature and develop it without affecting the main code, that is where a branch comes in.
+- **Create and switch to a new branch**
+
+This creates a branch called _new-world_ and switches to it. Any changes will now be applied to this new branch. The first branch is called _master_ or _main_, also known as the _primary branch_. 
+
+2. **Check your branch**
 
 
-The code above creates a new branch called new-world and then moves to that branch. Now whatever changes you make will be made on that branch.
+This shows all branches. The active one is highlighted with (*). 
 
-You can check what branch you are on by typing the code below into the command line:
-
-The first branch is called master or main, and is known as the primary branch; any other branch is often named like new-world.
-
-After working on your branch, if you wish to merge it, simply type:
+3. **Merge the branch into the main branch**
 
 
+Once changes are made to the branch, this switches back to the main branch and merges changes from _new-world_. 
 
-
-And just like that, we created a repo, made a commit, created a branch, and merged it with the main branch.
-
-If you wish to exit the branch that you are currently in and return to the main branch, use:
-
-If you want to keep track of your files locally, then Git helps you do that, but if you wish to collaborate with a team then use GitHub. Now that we have set up Git, it is important to set up GitHub to make sure that your repositories can be shared and hosted on the cloud. This way other members of your team can track changes on a public platform.
 
 ## Setting up GitHub on Windows
 
-- _**Sign up**_: Go to the [GitHub website](https://github.com/). Click on [sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F) and follow the prompt.
+### Creating a GitHub account
 
-Once you have signed up you can[ sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsignup%3Fref_cta%3DSign%2Bup%26ref_loc%3Dheader%2Blogged%2Bout%26ref_page%3D%252F%26source%3Dheader-home) to your account and get started.
+#### **Sign up**: 
 
-- _**Create a new repository**_: As I mentioned, GitHub is very much like Git, we can also create a repository on our GitHub. The difference is you are interacting with a user interface to achieve this.
+1. Go to the [GitHub website](https://github.com/). 
 
-### Creating a repository 
+2. Click on [sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F) and follow the prompt.
 
-Once you are logged in to your GitHub account, you will see something similar to the image displayed below. Click on the icon on the left depicting new to create a new repository.
+3. Once you have signed up, [ sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsignup%3Fref_cta%3DSign%2Bup%26ref_loc%3Dheader%2Blogged%2Bout%26ref_page%3D%252F%26source%3Dheader-home) to access your account.
 
+#### **Create a new repository**: 
 
+1. On the GitHub home page, click the **New** button to create a repository.
 
-Once you click on new, you will get a repository template that will help you specify the kind of repository you wish to build. There will be details like, whether the repository will be public or private, if there are licenses to add, and what files the repository will take.
+2. Fill in repository details, such as:
 
+    - Repository name
 
-Click on Create Repository, and there you have it.
+    - Public or private visibility
 
-Now remember that we can create a repository from the command line using Git. And we have now learned how to create a repo on GitHub.
+    - License or README options
 
-Push repo from Git to GitHub: You can also push a local repository from the command line to GitHub.
+3. Click **Create repository**.
 
-I have created a repository called C-test. To push the repo that I have created in Git called new-world to the GitHub repository I have created, all I have to do is copy the link of the repository I posted and do the following in the command line:
+Now you have a GitHub repository.
 
-add the GitHub link
+### Push a local repository to GitHub
 
+Suppose you already created a local repository called _new-world_ and a GitHub repository called _c-test_. To connect and push: 
 
-push the git repo to GitHub
+1. Add the GitHub repository link:
 
-You will see a prompt to authenticate this action and give git access to your GitHub.
+2. Push your local repository:
 
-And just like that, you pushed your repo from Git to GitHub using the command line.
+3. Authenticate when prompted to allow Git to access GitHub.
 
-If you wish to create a branch of the repo that you have just pushed, you simply click the branch option on the repository.
+Now your local repository is on GitHub.
 
+### Create a branch on GitHub 
 
-And just like that you pushed your repo from Git to GitHub using the command line.
+To add a branch directly on GitHUb: 
 
-If you wish to create a branch of the repo that you have just pushed, you simply click the branch option on the repository.
+1. Go to your repository.
 
-I am adding a file called go to the branch good in the image above.
+2. Click the Branch dropdown.
 
-It is so much easier to use GitHub to create repositories, add branches, commit, and merge because of the graphical user interface. All you have to do is click on the icons on the screen compared to typing in commands like in Git.
+3. Type a branch name (for example, good) and create it.
 
-So far, we have seen how Git and GitHub work. For the sake of the length of this article, I will not explain GitHub with VSCode but you can watch this video to get a hang of it:
+4. Add or edit files in this branch through the GitHub interface.
 
-With all the knowledge we have shared here and those in[ my previous articles](https://medium.com/@martinscharles561), you are ready to write your first C# project and host it on GitHub.
+## Next steps 
 
-Next time we meet, we will be writing our first C# project and hosting it on GitHub!
+GitHub makes it easy to create repositories, add branches, commit, and merge with its graphical interface.
+
+With all the knowledge shared here and those in[ previous articles](https://medium.com/@martinscharles561), you are ready to: 
+
+- Create and collaborate with other developers. 
+
+- Commit, branch and merge changes using Git and GitHub
+
+- Host your projects on GitHub.
+
+👉 In the next tutorial, you’ll write your first C# project and host it on GitHub.
 
 ## REFERENCES
 
