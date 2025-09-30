@@ -1,7 +1,7 @@
 # Git and GitHub for Beginners
 by [Charles Martins](https://www.linkedin.com/in/charles-o-martins/)
 
-![Git and GitHub](C:/Users/PC/Downloads/IGG)
+![Git and GitHub](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/IGG.jpg?raw=true)
 
 ## Introduction
 
