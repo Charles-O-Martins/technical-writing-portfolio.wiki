@@ -29,6 +29,8 @@ By the end of this article, you would have learnt the following:
 
 ### What is Git?
 
+![Git](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/what%20is%20Git.png?raw=true)
+
 Git is a distributed version control system developed in 2005 by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds). 
 
 A distributed version control system (DVCS) allows developers to have their own complete copy of a project's source code, along with its entire revision history. In simpler terms, it's like providing identical copies of a codebase to different computers. 
@@ -51,27 +53,27 @@ Although Git is the most widely used DVCS, other systems like *Mercurial* and *B
 
 Git ensures effective collaboration by allowing developers to:
 
-- **Clone repositories and create backup files.**
+1. **Clone repositories and create backup files.**
 
-A repository stores project files along with their history. It can exist:
+ A repository stores project files along with their history. It can exist:
 - Locally (on your computer, using Git).
 - Remotely (on cloud platforms like GitHub or GitLab). 
 
-When engineers clone a repository, Git saves a full copy of the project on their local machine or hard drive. This copy works as a backup if the main server fails. 
+   When engineers clone a repository, Git saves a full copy of the project on their local machine or hard drive. This copy works as a backup if the main server fails. 
 
-- **Build Faster with Branching and Merging.**
+2. **Build Faster with Branching and Merging.**
 
-Branches create separate workspaces so developers can: 
+ Branches create separate workspaces so developers can: 
 
 - Experiment with new features. 
 - Fix bugs. 
 - Work on different tasks simultaneously. 
 
-After changes are made on branches, developers merge them back into the main project. Git tracks the changes made and ensures a smooth merging. Branches are lightweight, making software development faster. 
+ After changes are made on branches, developers merge them back into the main project. Git tracks the changes made and ensures a smooth merging. Branches are lightweight, making software development faster. 
 
-- **Review Code and Provide Swift Feedback.**
+3. **Review Code and Provide Swift Feedback.**
 
-Since Git distributes full copies of the project, developers can: 
+ Since Git distributes full copies of the project, developers can: 
 
 - Review code offline on their personal computer. 
 - Edit and debug code faster. 
@@ -79,6 +81,8 @@ Since Git distributes full copies of the project, developers can:
 
 
 ### What is GitHub?
+
+![GitHub Features](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/GitHub-Features.jpg?raw=true)
 
 GitHub is a cloud-based platform that builds on Git. GitHub allows developers to: 
 
@@ -108,6 +112,8 @@ GitHub acts as a central hub for millions of repositories. Developers can store,
 
 ## Git vs GitHub
 
+![Git vs GitHub](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Git-vs-GitHub.JPG?raw=true)
+
 Git and GitHub both support collaboration in software development. However, they serve different purposes:  
 
 - **Git** is a version control system installed and maintained on your local computer, while **GitHub** is a cloud-based platform that hosts Git repositories.
@@ -129,25 +135,29 @@ Git and GitHub both support collaboration in software development. However, they
 
 #### **Download Git**: 
 
-Go to the [official Git site](https://git-scm.com/downloads) and download the latest versinon for Windows. 
+![Download Git for Windows](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Download-windows-Git.JPG)
+
+Go to the [official Git site](https://git-scm.com/downloads) and download the latest version for Windows. 
 
 #### **Verify installation**: 
 
 Open Command Prompt and run: 
 
+```bash
+git --version
+```
 
 The command line will display what version of git is installed.
+
+![git version display](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/gitversion.JPG?raw=true)
 
 
 #### **Look up other available Git commands**: 
 
 To see all available Git commands, run: 
- 
-
-
-You will get a display like this:
-
-
+ ```bash 
+git --help
+```
 
 #### **Setup user details**: 
 
@@ -155,11 +165,19 @@ Configure your Git Username and email. These details will appear in your commits
 
 1. **Set a global username**
 
+```bash 
+git config --global user.name charlesmartins
+```
+
 
 This command sets your username globally so your commits show as **charlesmartins**
 
+
 2. **Set a global email**
 
+```bash 
+git config --global user.email martinscharles561@gmail.com
+```
 
 This command sets your email globally so it appears in all commits as martinscharles561@gmail.com.
 
@@ -168,39 +186,62 @@ This command sets your email globally so it appears in all commits as martinscha
 
 1. **Create a directory** 
 
+```bash 
+mkdir BashExercises
+```
 
+```bash 
+cd BashExercises 
+```
 
 This command creates a folder called BashExercises and navigates into it. Note that the _mkdr_ command creates the directory and the _cd_ command enters it. 
 
 2. **Initialize the directory as a Git repository** 
 
-
+```bash 
+git init
+```
 
 This turns the folder into a Git repository. 
 
-
 #### **Add files to Git repository**: 
 
-1. **Create a file** 
+1. **Create a file**
 
+The git repository appears as a folder on your laptop. You can add files or update the content of this repository. 
 
+![BashExercises](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/BashExercises%20folder.JPG?raw=true)
+
+![create a file](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/demotext.JPG?raw=true)
+
+![Hello World in demo test file](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Helloworld-Text.JPG?raw=true)
+ 
 This creates a text file called demo-test.txt with the content Hello world.
 
 2. **Stage the file** 
 
+```bash 
+git add demo-test.TXT
+```
 
 This adds the file to the staging area so Git can track it. 
 
 
 3. **Check repository status**
 
+```bash 
+git status
+```
+
 This shows which files are staged and ready to commit. 
 
 4. **Commit the file** 
 
+```bash
+git commit -m "committing a text file"
+```
 
-A commit records changes and includes a message explaining why you made them. 
-
+A commit records changes and includes a message explaining why you made them. The message in quotes is important because it helps other programmers who may use your code understand why you have made that commit and what the commit does.
 
 ### Branch and Merge with Git
 
@@ -208,18 +249,31 @@ As I stated earlier, the best thing about git is the ability to branch and merge
 
 - **Create and switch to a new branch**
 
+```bash
+git checkout -b new-world
+```
+
 This creates a branch called _new-world_ and switches to it. Any changes will now be applied to this new branch. The first branch is called _master_ or _main_, also known as the _primary branch_. 
 
 2. **Check your branch**
 
-
+```bash
+git branch 
+```
 This shows all branches. The active one is highlighted with (*). 
 
 3. **Merge the branch into the main branch**
 
-
+```bash
+git merge new-world
+```
 Once changes are made to the branch, this switches back to the main branch and merges changes from _new-world_. 
 
+If you wish to exit the branch that you are currently in and return to the main branch, use:
+
+```bash
+git checkout master 
+```
 
 ## Setting up GitHub on Windows
 
@@ -233,9 +287,13 @@ Once changes are made to the branch, this switches back to the main branch and m
 
 3. Once you have signed up, [ sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsignup%3Fref_cta%3DSign%2Bup%26ref_loc%3Dheader%2Blogged%2Bout%26ref_page%3D%252F%26source%3Dheader-home) to access your account.
 
+![GitHub login](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Frontpage%20Git.JPG?raw=true)
+
 #### **Create a new repository**: 
 
 1. On the GitHub home page, click the **New** button to create a repository.
+
+![new repository](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/create%20repository.webp?raw=true)
 
 2. Fill in repository details, such as:
 
@@ -244,6 +302,8 @@ Once changes are made to the branch, this switches back to the main branch and m
     - Public or private visibility
 
     - License or README options
+
+![fill in new repository details](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/new%20repo.webp?raw=true)
 
 3. Click **Create repository**.
 
@@ -255,15 +315,27 @@ Suppose you already created a local repository called _new-world_ and a GitHub r
 
 1. Add the GitHub repository link:
 
+```bash
+git remote add origin https://github.com/MartinsCharles/C-test
+```
+
 2. Push your local repository:
 
+```bash 
+git push -u origin bad
+```
+
 3. Authenticate when prompted to allow Git to access GitHub.
+
+
+![authenticate actio](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/authenticate%20action.webp?raw=true)
+
 
 Now your local repository is on GitHub.
 
 ### Create a branch on GitHub 
 
-To add a branch directly on GitHUb: 
+To add a branch directly on GitHub: 
 
 1. Go to your repository.
 
@@ -273,9 +345,20 @@ To add a branch directly on GitHUb:
 
 4. Add or edit files in this branch through the GitHub interface.
 
+![create branch](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/authenticate2.webp?raw+true)
+
+
+![add file to branch](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/moreauth.webp?raw=true)
+
+
+
 ## Next steps 
 
 GitHub makes it easy to create repositories, add branches, commit, and merge with its graphical interface.
+
+For the sake of the length of this article, I will not explain GitHub with VSCode, but you can watch this video to get a hang of it:
+
+[![Watch the video](https://img.youtube.com/vi/mR9jhYD3bnI/0.jpg)](https://youtu.be/mR9jhYD3bnI)
 
 With all the knowledge shared here and those in[ previous articles](https://medium.com/@martinscharles561), you are ready to: 
 
