@@ -1,7 +1,7 @@
 # Git and GitHub for Beginners
 by [Charles Martins](https://www.linkedin.com/in/charles-o-martins/)
 
-![Git and GitHub](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/IGG.jpg?raw=true)
+![Git and GitHub](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/IGG%20(1).jpg?raw=true)
 
 ## Introduction
 
@@ -29,7 +29,7 @@ By the end of this article, you would have learnt the following:
 
 ### What is Git?
 
-![Git](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/what%20is%20Git.png?raw=true)
+![Git](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/what%20is%20Git.png?raw=true)
 
 Git is a distributed version control system developed in 2005 by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds). 
 
@@ -82,7 +82,7 @@ Git ensures effective collaboration by allowing developers to:
 
 ### What is GitHub?
 
-![GitHub Features](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/GitHub-Features.jpg?raw=true)
+![GitHub Features](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/GitHub%20features.webp?raw=true)
 
 GitHub is a cloud-based platform that builds on Git. GitHub allows developers to: 
 
@@ -112,7 +112,7 @@ GitHub acts as a central hub for millions of repositories. Developers can store,
 
 ## Git vs GitHub
 
-![Git vs GitHub](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Git-vs-GitHub.JPG?raw=true)
+![Git vs GitHub](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/Git-vs-GitHub.JPG?raw=true)
 
 Git and GitHub both support collaboration in software development. However, they serve different purposes:  
 
@@ -135,7 +135,7 @@ Git and GitHub both support collaboration in software development. However, they
 
 #### **Download Git**: 
 
-![Download Git for Windows](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Download-windows-Git.JPG)
+![Download Git for Windows](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/Download-windows-Git.JPG?raw=true)
 
 Go to the [official Git site](https://git-scm.com/downloads) and download the latest version for Windows. 
 
@@ -149,7 +149,7 @@ git --version
 
 The command line will display what version of git is installed.
 
-![git version display](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/gitversion.JPG?raw=true)
+![git version display](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/gitversion.JPG?raw=true)
 
 
 #### **Look up other available Git commands**: 
@@ -210,11 +210,11 @@ This turns the folder into a Git repository.
 
 The git repository appears as a folder on your laptop. You can add files or update the content of this repository. 
 
-![BashExercises](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/BashExercises%20folder.JPG?raw=true)
+![BashExercises](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/BashExercises%20folder.JPG?raw=true)
 
-![create a file](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/demotext.JPG?raw=true)
+![create a file](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/demotext.JPG?raw=true)
 
-![Hello World in demo test file](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Helloworld-Text.JPG?raw=true)
+![Hello World in demo test file](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/Helloworld-Text.JPG?raw=true)
  
 This creates a text file called demo-test.txt with the content Hello world.
 
@@ -287,13 +287,13 @@ git checkout master
 
 3. Once you have signed up, [ sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsignup%3Fref_cta%3DSign%2Bup%26ref_loc%3Dheader%2Blogged%2Bout%26ref_page%3D%252F%26source%3Dheader-home) to access your account.
 
-![GitHub login](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/Frontpage%20Git.JPG?raw=true)
+![GitHub login](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/Frontpage%20Git.JPG)
 
 #### **Create a new repository**: 
 
 1. On the GitHub home page, click the **New** button to create a repository.
 
-![new repository](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/create%20repository.webp?raw=true)
+![new repository](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/create%20repository.webp?raw=true)
 
 2. Fill in repository details, such as:
 
@@ -303,7 +303,7 @@ git checkout master
 
     - License or README options
 
-![fill in new repository details](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/new%20repo.webp?raw=true)
+![fill in new repository details](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/new%20repo.webp?raw=true)
 
 3. Click **Create repository**.
 
@@ -328,7 +328,7 @@ git push -u origin bad
 3. Authenticate when prompted to allow Git to access GitHub.
 
 
-![authenticate actio](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/authenticate%20action.webp?raw=true)
+![authenticate action](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/authenticate%20action.webp?raw=true)
 
 
 Now your local repository is on GitHub.
@@ -345,10 +345,10 @@ To add a branch directly on GitHub:
 
 4. Add or edit files in this branch through the GitHub interface.
 
-![create branch](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/authenticate2.webp?raw+true)
+![create branch](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/authenticate2.webp?raw+true)
 
 
-![add file to branch](https://github.com/Charles-O-Martins/Technical-Article-One/blob/main/moreauth.webp?raw=true)
+![add file to branch](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images/moreauth.webp?raw=true)
 
 
 
