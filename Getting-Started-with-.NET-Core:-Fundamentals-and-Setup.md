@@ -2,7 +2,7 @@
 
 by [Charles Martins](https://www.linkedin.com/in/charles-o-martins/)
 
-![Net Core](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Net%20Core.webp)
+![Net Core](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/dotnet.avif?raw=true)
 
 ## Introduction
 
@@ -24,7 +24,7 @@ In this article, you'll learn:
 > 
 > [The possibilities of .NET Core for software developers](#)
 
-![.NET Core vs .NET Framework](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/NET-Core-vs.-.NET-Framework.jpg)
+![.NET Core vs .NET Framework](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/NET-Core-vs.-.NET-Framework.jpg?raw=true)
 
 ### What Does .NET Mean?
 
@@ -73,7 +73,7 @@ Although the .NET Framework has its own benefits, this article focuses only on .
 
 #### Why .NET Core? 
 
-![Net Developer](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Net%20Developer.webp)
+![Net Developer](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Net%20Developer.webp?raw=true)
 
 .NET Core quickly gained popularity for several key reasons:
 
@@ -116,5 +116,183 @@ It uses Just-In-Time (JIT) compilation, a component of the Common Language Runti
 
 This versatility makes .NET Core a flexible platform for both enterprise and personal projects.
 
+#### Where .NET Core is Used 
+
+Learning .NET Core opens up a wide range of opportunities across different industries. Its cross-platform, high-performance, and secure design makes it a top choice for building scalable and reliable applications.
+
+Below are some major industries that use .NET Core:
+
+- **Healthcare**
+
+Healthcare organizations use .NET Core to develop secure, data-driven systems for managing patient records, appointments, and diagnostics.
+Applications built with .NET Core support interoperability, data security, and integration with existing hospital management systems.
+
+- **Enterprise and Business**
+
+Many enterprises and e-commerce companies use .NET Core to power web and mobile applications that support daily operations.
+Its modular architecture and cloud compatibility make it ideal for large-scale business platforms.
+
+- **Big Tech**
+
+Leading technology companies—including Microsoft, Cisco, Intel, and J.P. Morgan—use .NET Core for internal tools and customer-facing products.
+Its flexibility and performance make it a strong choice for enterprise-grade solutions.
+
+- **Fintech**
+
+Banks, financial services, and payment platforms use .NET Core to build secure, high-performance, and transaction-heavy applications.
+The framework’s reliability helps meet strict compliance and uptime requirements in the financial industry.
+
+
+
+## Core Components of .NET Core? 
+![core components of .NET](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Zi-r9t3JpQ5PTPnt_Core-components-of-.NET-architecture.avif?raw=true)
+
+.NET Core is made up of a **runtime**, **libraries**, and **development tools** that work together to support multiple programming languages such as **C#**, **Visual Basic**, and **F#**.
+
+The four major components of the .NET Core framework are:
+
+- **CoreCLR**
+
+- **CoreFX**
+
+- **CLI tools**
+
+- **Roslyn**
+
+### 1. CoreCLR 
+
+**CoreCLR** is the **runtime** for .NET Core. It serves as the **execution engine** that runs the code in .NET Core. 
+
+The **Common Language Runtime (CLR)** simplifies the design of components and applications whose objects interact across languages. It does this by:
+
+- **Managing object layouts and references**
+
+- **Locating and loading classes**
+
+- **Resolving method invocations**
+
+- **Generating native code**
+
+- **Enforcing security**
+
+- **Setting runtime context boundaries**
+
+The CLR also includes key features such as:
+
+- **Just-In-Time (JIT) compilation** for converting intermediate language (IL) to native code at runtime.
+
+- **Garbage collection**, which automatically manages memory allocation and cleanup.
+
+### 2. CoreFX
+
+**CoreFX** is the **set of foundational libraries** that provides the functionality for .NET Core applications. Developers can include only the libraries needed for their projects, making applications more lightweight and modular. 
+
+It provides APIs for tasks such as: 
+
+- File and Network I/O
+- Collections and data types 
+- Networking 
+- Data transfer
+- XML and JSON serialization 
+- Security and cryptography
+
+These libraries form the base of most .NET Core applications and make cross-platform development consistent.
+
+### 3. CLI Tools
+
+The **Command-Line Interface (CLI)** provides tools for building, running, and publishing .NET applications from the terminal.
+
+You can use the **.NET CLI** to create projects, manage dependencies, build, and deploy applications.
+It follows the command structure:
+
+```bash 
+dotnet <command> <argument> <option>
+```
+
+**Example:**
+
+```bash 
+dotnet build
+```
+This command compiles your application and all of its dependencies into executable code.
+
+### 4. Roslyn
+
+**Roslyn** is the **.NET compiler platform** for C# and Visual Basic. It provides rich code analysis APIs that make it easier to:
+
+- Analyze, refactor, and generate source code
+
+- Integrate compiler features directly into development tools (like Visual Studio and VS Code)
+
+Roslyn powers modern code editors with intelligent features such as **syntax highlighting, auto-completion, and real-time error detection.**
+
+## Setting Up .NET Core 
+
+![setting up dotNET Core](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Desktop-setup.jpg?raw=true)
+
+### Check if .NET is installed 
+
+Before installing .NET Core, verify whether it’s already installed on your system. To do this: 
+
+1. Open your **Command Prompt** by typing `cmd` in your Windows search bar and pressing **Enter**
+
+2. In the terminal, type the  following command and press **Enter**:
+
+```bash 
+dotnet
+```
+If .NET is installed, you'll see information about available SDKs and runtimes displayed in your console. 
+
+If you receive a message like: 
+
+```kotlin 
+'dotnet' is not recognized as an internal or external command
+```
+This means that .NET is not installed on your system. 
+
+### Install .NET SDK 
+
+If .NET isn't installed, you'll need to download the **.NET SDK** (Software Development Kit). 
+
+1. Visit the official [.NET download page](https://dotnet.microsoft.com/en-us/download).
+2. Choose your operating system (Windows, macOS, or Linux). 
+
+![Download .NET](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Download%20.NET.JPG?raw=true)
+
+3. Download and run the installer for the **.NET 8.0 SDK (LTS)** version.
+
+4. Follow the installation prompts to complete setup. 
+
+![install dotnet](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/install%20dotnet.JPG?raw=true)
+
+> **Note:** Long-Term Support (LTS) versions, like .NET 8, are recommended for most developers because they offer stability and extended support. 
+
+### Verify the Installation
+
+After installation, verify your setup by checking the installed .NET version:
+
+```bash 
+dotnet --version
+```
+You’ll see an output similar to:
+
+![cmd](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/cmd%20dotnet.JPG?raw=true)
+
+This confirms that .NET is installed and ready to use.
+
+### Explore Available Commands
+
+You can list all available .NET CLI commands by running:
+
+```bash 
+dotnet --help
+```
+This displays a list of SDK commands and options for building, running, publishing, and managing .NET projects.
+
+## Next Steps 
+
+Congratulations! You’ve successfully completed your .NET setup and executed your first commands. Next, you can start building applications using C#, one of .NET’s core languages.
+
+> Next Up: [C# Fundamentals]()
 
 
