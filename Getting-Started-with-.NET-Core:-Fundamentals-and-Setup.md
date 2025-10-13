@@ -14,15 +14,16 @@ This article provides all the key information you need to understand .NET Core a
 
 In this article, you'll learn: 
 
-> [The difference between .NET Core and the .NET Framework](#)
+> [The difference between .NET Core and the .NET Framework](#NET-Framework-vs-NET-Core)
 > 
-> [What .NET Core is and how it works](#)
+> [The possibilities of .NET Core for software developers](#Why-Developers-Choose-NET-Core)
 >
-> [How to set up .NET Core on Windows](#)
-> 
-> [Basic .NET Core commands](#)
-> 
-> [The possibilities of .NET Core for software developers](#)
+> [What .NET Core is and how it works](#Core-Components-of-NET-Core)
+>
+> [How to set up .NET Core on Windows](#Setting-Up-NET-Core)
+ 
+
+
 
 ![.NET Core vs .NET Framework](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/NET-Core-vs.-.NET-Framework.jpg?raw=true)
 
@@ -32,11 +33,11 @@ The term “.NET” is short for **Network**. It was first used as a **top-level
 
 In software development, **.NET** is also the name of a software framework created by Microsoft. It provides a runtime environment, libraries, and tools for building applications.
 
-## .NET Framework vs. .NET Core
+## .NET Framework vs .NET Core
 
-The **.NET Framework** is Microsoft’s original development platform for building Windows applications. It compiles and runs programs written in languages such as **C#** and **Visual Basic** (VB.NET). Applications built with the .NET Framework run only on Windows, so they aren’t cross-platform.
+The **[.NET Framework](https://learn.microsoft.com/en-us/dotnet/framework/)** is Microsoft’s original development platform for building Windows applications. It compiles and runs programs written in languages such as **C#** and **Visual Basic** (VB.NET). Applications built with the .NET Framework run only on Windows, so they aren’t cross-platform.
 
-The **.NET Core platform**, on the other hand, was introduced by Microsoft in 2014 as an open-source, cross-platform successor to the .NET Framework. Unlike the .NET Framework, .NET Core runs on Windows, Linux, and macOS. It supports major languages like C# and F#, and it’s optimized for cloud-based and modern web applications.
+The **[.NET Core platform](http://learn.microsoft.com/en-us/dotnet/core/introduction)**, on the other hand, was introduced by Microsoft in 2014 as an open-source, cross-platform successor to the .NET Framework. Unlike the .NET Framework, .NET Core runs on Windows, Linux, and macOS. It supports major languages like C# and F#, and it’s optimized for cloud-based and modern web applications.
 
 #### Difference between .NET Framework and .NET Core
 
@@ -145,7 +146,7 @@ The framework’s reliability helps meet strict compliance and uptime requiremen
 
 
 ## Core Components of .NET Core? 
-![core components of .NET](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Zi-r9t3JpQ5PTPnt_Core-components-of-.NET-architecture.avif?raw=true)
+![core components of .NET](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/.NET%20Core%20comp.jpg?raw=true)
 
 .NET Core is made up of a **runtime**, **libraries**, and **development tools** that work together to support multiple programming languages such as **C#**, **Visual Basic**, and **F#**.
 
@@ -259,7 +260,7 @@ If .NET isn't installed, you'll need to download the **.NET SDK** (Software Deve
 
 ![Download .NET](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_2/Download%20.NET.JPG?raw=true)
 
-3. Download and run the installer for the **.NET 8.0 SDK (LTS)** version.
+3. Download and run the installer for the **[.NET 8.0 SDK (LTS)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)** version.
 
 4. Follow the installation prompts to complete setup. 
 
@@ -295,4 +296,21 @@ Congratulations! You’ve successfully completed your .NET setup and executed yo
 
 > Next Up: [C# Fundamentals]()
 
+## References
+
+1. What Is a .NET Developer? Explore the .NET Developer Career Path.” Noble Desktop.
+https://www.nobledesktop.com/careers/net-developer#related-careers
+
+2. “Why Use the .NET Platform? Top Benefits For 5 Industries.” BairesDev.
+https://www.bairesdev.com/net/benefits/
+
+3. Chand, M. “What Is .NET Core?” CSharpCorner.
+https://www.c-sharpcorner.com/article/what-is-dot-net-core/#:~:text=modular%2C%20and%20flexible.-
+.
+
+4. “What makes .NET Core? — Learn C# in 7 Days [Book, O’Reilly].”
+https://www.oreilly.com/library/view/learn-c-in/9781787287044/46e740c3-3be5-42c8-b813-d51fa9e3782e.xhtml#:~:text=NET%20Core%3F-
+
+5. “Microsoft .NET and .NET Core — Microsoft Lifecycle.” Microsoft Learn.
+https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-and-net-core
 
