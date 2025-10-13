@@ -354,21 +354,13 @@ To add a branch directly on GitHub:
 
 ## Next steps 
 
-GitHub makes it easy to create repositories, add branches, commit, and merge with its graphical interface.
-
 For the sake of the length of this article, I will not explain GitHub with VSCode, but you can watch this video to get a hang of it:
 
 [![Watch the video](https://img.youtube.com/vi/mR9jhYD3bnI/0.jpg)](https://youtu.be/mR9jhYD3bnI)
 
-With all the knowledge shared here and those in[ previous articles](https://medium.com/@martinscharles561), you are ready to: 
+Now that you’ve learned the basics of Git and GitHub, you can take the next step toward becoming a confident developer.
 
-- Create and collaborate with other developers. 
-
-- Commit, branch and merge changes using Git and GitHub
-
-- Host your projects on GitHub.
-
-👉 In the next tutorial, you’ll write your first C# project and host it on GitHub.
+> Next Up: [Getting Started with .NET Core](https://github.com/Charles-O-Martins/technical-writing-portfolio/wiki/Getting-Started-with-.NET-Core:-Fundamentals-and-Setup)
 
 ## REFERENCES
 
