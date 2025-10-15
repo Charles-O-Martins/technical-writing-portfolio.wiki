@@ -14,7 +14,7 @@ In this article, I will explain:
 
 - [Expressions and Statements in C# Programming]() 
 - [Types of Statements]()
-- {Arrays in C# Programming]()
+- [Arrays in C# Programming]()
 - [Types of Arrays]()
 - [Common Array Properties and Methods in C#](url)
 
@@ -456,6 +456,49 @@ This code iterates through each sub-array and prints its elements.
 
 Unlike multi-dimensional arrays, **jagged arrays** can have rows of **unequal lengths**, making them more memory-efficient when data rows vary in size.
 
-## Properties in Arrays 
+## Common Array Properties and Methods in C#
 
+Arrays in C# come with several built-in **properties** and **methods** that make data manipulation easier and more efficient.
 
+Assume your array is named `arrayName`. The following are commonly used properties and methods:
+
+|Property/Method|Description|Default/Example|
+|-------------------|------------------------|------------|
+| `arrayName.IsFixedSize` | Returns a Boolean value that indicates whether the array has a fixed size. | Always `true` for arrays. |
+|`arrayName.IsReadOnly`| Returns a Boolean value that shows whether the array is read-only.| Default is `false`.|
+|`arrayName.Length`|Returns the total number of elements across all dimensions of the array.|`int length = arrayName.Length;`|
+|`arrayName.Rank`|Returns the number of dimensions in the array (its rank).|`1`for one-dimensional arrays|
+|`arrayName.BinarySearch()`| Searches a **sorted one-dimensional array** for a specific value using a binary search algorithm.|`int index = arrayName.BinarySearch(arrayName, 42);`|
+|`arrayName.ConvertAll`|Converts an array of one type to another type.|`string[] strArr = arrayName.ConvertAll(intArr, x => x.ToString());`|
+|`arrayName.ForEach()`| Performs a specified action on each element in the array.|`arrayName.ForEach(numbers, n => Console.WriteLine(n * n));`|
+
+> **Note**: The `Array` class in C# also includes methods for sorting, reversing, and finding indices. You can explore more [properties of an array](https://youtu.be/ygNmM9p7gVw?si=RngNmOvvm_Dgiv-z). 
+
+## Conclusion
+
+That brings us to the end of this article: a detailed look at arrays and their key features in C#.
+As next steps, we will be building a C# project to showcase all we've learnt so far. 
+
+👉 Stay tuned, and follow my [Medium page](https://medium.com/@martinscharles561) for more articles on C# programming and other developer fundamentals.
+
+## References
+
+BairesDev. (n.d.). C# development company. Retrieved October 13, 2025, from [https://www.bairesdev.com/technologies/c-sharp/](https://www.bairesdev.com/technologies/c-sharp/#:~:text=Developed%20by%20Microsoft%20in%202000)
+
+Charles, M. (2023). Getting started with .NET Core: Fundamentals and setup. Medium. Retrieved from https://medium.com/@martinscharles561/getting-started-with-dotnet-core-fundamentals-and-setup-a5ba7676b16
+
+Doherty, E. (2020). What is object-oriented programming? OOP explained in depth. Educative. Retrieved from https://www.educative.io/blog/object-oriented-programming
+
+Great Learning. (2022). C# vs C++: Differences and similarities between C# & C++. Great Learning Blog. Retrieved from [https://www.mygreatlearning.com/blog/c-sharp-vs-cpp/](https://www.mygreatlearning.com/blog/c-sharp-vs-cpp/#:~:text=Both%20C%2B%2B%20and%20C%23%20have)
+
+Microsoft. (n.d.). C# programming with Visual Studio Code. Microsoft Learn. Retrieved October 13, 2025, from https://code.visualstudio.com/docs/languages/csharp
+
+Microsoft. (n.d.). Learn how it works — Training module. Microsoft Learn. Retrieved October 13, 2025, from https://learn.microsoft.com/en-us/training/modules/csharp-write-first/3-how-it-works
+
+W3Schools. (n.d.). C# data types. Retrieved October 13, 2025, from https://www.w3schools.com/cs/cs_data_types.php
+
+W3Schools. (n.d.). C# variables. Retrieved October 13, 2025, from https://www.w3schools.com/cs/cs_variables.php
+
+W3Schools. (n.d.). History of C#. Retrieved October 13, 2025, from https://www.w3schools.in/csharp/history-of-csharp
+
+  
