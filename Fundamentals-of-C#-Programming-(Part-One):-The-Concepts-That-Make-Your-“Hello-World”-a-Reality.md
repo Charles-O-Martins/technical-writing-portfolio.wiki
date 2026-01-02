@@ -221,7 +221,7 @@ This is the basic structure of every C# program.
 
 ![C# class structure](https://github.com/Charles-O-Martins/technical-writing-portfolio/blob/main/images_3/Basic%20C%23%20structur.png?raw=true)
 
-#### Line !: 
+#### Line 1: 
 
 `using System; — C# includes predefined libraries containing important classes and functions like `Console`. The `using System` statement allows access to these libraries.
 
